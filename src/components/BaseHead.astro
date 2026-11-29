@@ -24,9 +24,7 @@ const { title, description, image = FallbackImage } = Astro.props;
 <!-- Global Metadata -->
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
-<!-- 検索エンジンに載せない（URLを知っている人だけ向け） -->
-<meta name="robots" content="noindex,nofollow" />
-<meta name="googlebot" content="noindex,nofollow" />
+{/* 検索エンジンに載せる（2026-11-29 に noindex,nofollow を外した。埋め込み用の /embed/ だけは各頁で noindex のまま）。この注記は頁には出力されない */}
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 <link rel="icon" href="/favicon.ico" />
 <link rel="sitemap" href="/sitemap-index.xml" />
